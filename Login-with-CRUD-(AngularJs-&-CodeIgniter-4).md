@@ -2,7 +2,7 @@ Pada kesempatan kali ini saya akan membuat sebuah web aplikasi menggunakan Angul
 
 1.buat projek angular terlebih dahulu pada local disk C dengan peritnah
  
-ng new project-uas
+`ng new project-uas`
 
 dan hasilnya kurang lebih seperti ini
 ![1](https://user-images.githubusercontent.com/62320463/88758808-8f222a00-d193-11ea-857f-50aaebcc16ee.png)
