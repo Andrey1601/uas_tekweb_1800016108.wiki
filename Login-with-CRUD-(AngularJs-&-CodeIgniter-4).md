@@ -18,8 +18,11 @@ dan hasilnya kurang lebih seperti ini
 3. buat component baru hapus, home, login, tambah dengan perintah
 
 `ng g c login // untuk halaman login`
+
 `ng g c home // untuk halaman home`
+
 `ng g c tambah // untuk dialog tambah data`
+
 `ng g c hapus // untuk dialog hapus`
 
 dan hasil foldernya akan seperti ini
